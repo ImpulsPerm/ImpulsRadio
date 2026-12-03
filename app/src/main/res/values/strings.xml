@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Импульс ФМ</string>
+    <string name="now_is_played">Вещает:</string>
+    <string name="important_access">Доступ к записи нужен для работы визуализации</string>
+    <string name="access_record">Пожалуйста предоставьте необходмимые доступы</string>
+    <string name="last_radios">Последние прослушанные радиостанции</string>
+    <string name="choise_radio">Выбор радио</string>
+    <string name="choose_region">Выбор региона</string>
+
+
+    <string name="notification_content_title">Playback cannot be resumed</string>
+    <string name="notification_content_text">Press on the play button on the media notification if it
+    is still present, otherwise please open the app to start the playback and re-connect the session
+    to the controller</string>
+
+<string name="notification_channel_name">Playback cannot be resumed</string>
+    <string name="get_access">Предоставить доступ</string>
+    <string name="server_error">Ошибка сервера</string>
+    <string name="unknown_error">Незивестная ошибка</string>
+    <string name="not_unique_id">Неверный запрос</string>
+    <string name="error_read">Ошибка чтения</string>
+    <string name="error_write">Ошибка записи</string>
+    <string name="not_internet">Нет соединения</string>
+    <string name="error_read_track">Ожидание ответа сервера</string>
+    <string name="last_songs">Последние композиции</string>
+</resources>
